@@ -1,0 +1,27 @@
+2026-12-25 11:43:13,917 [INFO] week_06_exercise_9_Quotes_sqlite: 已連線 SQLite：quotes_sqlite.db，資料表 quotes 準備好
+2026-12-25 11:43:14,339 [INFO] week_06_exercise_9_Quotes_sqlite: robots.txt 狀態碼：404
+2026-12-25 11:43:14,339 [INFO] week_06_exercise_9_Quotes_sqlite: robots.txt 檢查：允許爬取 http://quotes.toscrape.com/
+2026-12-25 11:43:14,550 [INFO] week_06_exercise_9_Quotes_sqlite: 第 1 頁 狀態碼 200：http://quotes.toscrape.com/page/1/
+2026-12-25 11:43:14,612 [INFO] week_06_exercise_9_Quotes_sqlite: 第 1 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:16,029 [INFO] week_06_exercise_9_Quotes_sqlite: 第 2 頁 狀態碼 200：http://quotes.toscrape.com/page/2/
+2026-12-25 11:43:16,037 [INFO] week_06_exercise_9_Quotes_sqlite: 第 2 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:17,242 [INFO] week_06_exercise_9_Quotes_sqlite: 第 3 頁 狀態碼 200：http://quotes.toscrape.com/page/3/
+2026-12-25 11:43:17,257 [INFO] week_06_exercise_9_Quotes_sqlite: 第 3 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:18,461 [INFO] week_06_exercise_9_Quotes_sqlite: 第 4 頁 狀態碼 200：http://quotes.toscrape.com/page/4/
+2026-12-25 11:43:18,475 [INFO] week_06_exercise_9_Quotes_sqlite: 第 4 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:19,684 [INFO] week_06_exercise_9_Quotes_sqlite: 第 5 頁 狀態碼 200：http://quotes.toscrape.com/page/5/
+2026-12-25 11:43:19,690 [INFO] week_06_exercise_9_Quotes_sqlite: 第 5 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:20,890 [INFO] week_06_exercise_9_Quotes_sqlite: 第 6 頁 狀態碼 200：http://quotes.toscrape.com/page/6/
+2026-12-25 11:43:20,903 [INFO] week_06_exercise_9_Quotes_sqlite: 第 6 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:22,112 [INFO] week_06_exercise_9_Quotes_sqlite: 第 7 頁 狀態碼 200：http://quotes.toscrape.com/page/7/
+2026-12-25 11:43:22,119 [INFO] week_06_exercise_9_Quotes_sqlite: 第 7 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:23,328 [INFO] week_06_exercise_9_Quotes_sqlite: 第 8 頁 狀態碼 200：http://quotes.toscrape.com/page/8/
+2026-12-25 11:43:23,334 [INFO] week_06_exercise_9_Quotes_sqlite: 第 8 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:24,544 [INFO] week_06_exercise_9_Quotes_sqlite: 第 9 頁 狀態碼 200：http://quotes.toscrape.com/page/9/
+2026-12-25 11:43:24,551 [INFO] week_06_exercise_9_Quotes_sqlite: 第 9 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:25,758 [INFO] week_06_exercise_9_Quotes_sqlite: 第 10 頁 狀態碼 200：http://quotes.toscrape.com/page/10/
+2026-12-25 11:43:25,766 [INFO] week_06_exercise_9_Quotes_sqlite: 第 10 頁：抓到 10 句、新增 10 筆
+2026-12-25 11:43:26,984 [INFO] week_06_exercise_9_Quotes_sqlite: 第 11 頁 狀態碼 200：http://quotes.toscrape.com/page/11/
+2026-12-25 11:43:26,988 [INFO] week_06_exercise_9_Quotes_sqlite: 第 11 頁沒有資料，停止
+2026-12-25 11:43:26,988 [INFO] week_06_exercise_9_Quotes_sqlite: 本次新增 100 筆；資料表共 100 筆、50 位作者
+2026-12-25 11:43:26,988 [INFO] week_06_exercise_9_Quotes_sqlite: 含單引號 ' 的名言或作者：24 筆
