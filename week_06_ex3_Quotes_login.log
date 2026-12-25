@@ -1,0 +1,16 @@
+2026-12-25 11:42:49,837 [INFO] week_06_exercise_3_Quotes_login: 開始爬取 http://quotes.toscrape.com/login
+2026-12-25 11:42:50,337 [INFO] week_06_exercise_3_Quotes_login: GET /login：狀態碼 200，cookie=['session']
+2026-12-25 11:42:52,423 [INFO] week_06_exercise_3_Quotes_login: POST /login：狀態碼 200，轉址到 http://quotes.toscrape.com/
+2026-12-25 11:42:52,437 [INFO] week_06_exercise_3_Quotes_login: 登入成功
+2026-12-25 11:42:52,655 [INFO] week_06_exercise_3_Quotes_login: 第 1 頁：10 句（累計 10 句）
+2026-12-25 11:42:54,551 [INFO] week_06_exercise_3_Quotes_login: 第 2 頁：10 句（累計 20 句）
+2026-12-25 11:42:56,131 [INFO] week_06_exercise_3_Quotes_login: 第 3 頁：10 句（累計 30 句）
+2026-12-25 11:42:58,288 [INFO] week_06_exercise_3_Quotes_login: 第 4 頁：10 句（累計 40 句）
+2026-12-25 11:42:59,772 [INFO] week_06_exercise_3_Quotes_login: 第 5 頁：10 句（累計 50 句）
+2026-12-25 11:43:01,878 [INFO] week_06_exercise_3_Quotes_login: 第 6 頁：10 句（累計 60 句）
+2026-12-25 11:43:03,422 [INFO] week_06_exercise_3_Quotes_login: 第 7 頁：10 句（累計 70 句）
+2026-12-25 11:43:05,066 [INFO] week_06_exercise_3_Quotes_login: 第 8 頁：10 句（累計 80 句）
+2026-12-25 11:43:06,717 [INFO] week_06_exercise_3_Quotes_login: 第 9 頁：10 句（累計 90 句）
+2026-12-25 11:43:08,809 [INFO] week_06_exercise_3_Quotes_login: 第 10 頁：10 句（累計 100 句）
+2026-12-25 11:43:10,549 [INFO] week_06_exercise_3_Quotes_login: 第 11 頁沒有資料，停止
+2026-12-25 11:43:10,553 [INFO] week_06_exercise_3_Quotes_login: 已存檔 quotes_all.csv：100 筆
