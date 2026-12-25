@@ -1,0 +1,16 @@
+2026-12-25 11:43:13,375 [INFO] week_06_exercise_8_iThome_robots: Python 3.12.10
+2026-12-25 11:43:13,648 [INFO] week_06_exercise_8_iThome_robots: robots.txt 狀態碼 200：https://www.ithome.com.tw/robots.txt
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: 首頁     [允許] https://www.ithome.com.tw/
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: 最新新聞   [允許] https://www.ithome.com.tw/latest
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: 單篇新聞   [允許] https://www.ithome.com.tw/news/171234
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: 站內搜尋   [允許] https://www.ithome.com.tw/search/python
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: 會員登入   [允許] https://www.ithome.com.tw/user/login/
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: CSS 檔  [允許] https://www.ithome.com.tw/misc/a.css
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: Crawl-delay：10 秒
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: GPTBot     爬 /latest：[禁止]
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: ClaudeBot  爬 /latest：[禁止]
+2026-12-25 11:43:13,650 [INFO] week_06_exercise_8_iThome_robots: Content-Signal：有宣告，出現在群組 ['*']
+2026-12-25 11:43:13,651 [INFO] week_06_exercise_8_iThome_robots: MyCustomBot 適用 User-agent: * 群組
+2026-12-25 11:43:13,651 [INFO] week_06_exercise_8_iThome_robots:   search   = yes    建立搜尋索引、提供搜尋結果（不含 AI 摘要）
+2026-12-25 11:43:13,651 [INFO] week_06_exercise_8_iThome_robots:   ai-input = yes    把內容即時餵給 AI 模型（例如 RAG、AI 回答時引用）
+2026-12-25 11:43:13,651 [INFO] week_06_exercise_8_iThome_robots:   ai-train = no     拿來訓練或微調 AI 模型
