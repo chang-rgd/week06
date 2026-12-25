@@ -1,0 +1,13 @@
+2026-12-25 11:43:27,369 [INFO] week_06_exercise_10_Quotes_select: Q1 : 共 100 句名言、50 位作者
+2026-12-25 11:43:27,372 [INFO] week_06_exercise_10_Quotes_select: Q2 : Albert Einstein 共 10 句，前 3 句：
+2026-12-25 11:43:27,372 [INFO] week_06_exercise_10_Quotes_select:    The world as we have created it is a process of our thinking
+2026-12-25 11:43:27,372 [INFO] week_06_exercise_10_Quotes_select:    There are only two ways to live your life. One is as though 
+2026-12-25 11:43:27,372 [INFO] week_06_exercise_10_Quotes_select:    Try not to become a man of success. Rather become a man of v
+2026-12-25 11:43:27,373 [INFO] week_06_exercise_10_Quotes_select: Q3 : 句數最多的前 5 位作者：
+2026-12-25 11:43:27,373 [INFO] week_06_exercise_10_Quotes_select:    Albert Einstein    10
+2026-12-25 11:43:27,373 [INFO] week_06_exercise_10_Quotes_select:    J.K. Rowling       9
+2026-12-25 11:43:27,373 [INFO] week_06_exercise_10_Quotes_select:    Marilyn Monroe     7
+2026-12-25 11:43:27,373 [INFO] week_06_exercise_10_Quotes_select:    Dr. Seuss          6
+2026-12-25 11:43:27,373 [INFO] week_06_exercise_10_Quotes_select:    Mark Twain         6
+2026-12-25 11:43:27,374 [INFO] week_06_exercise_10_Quotes_select: Q4 : tags LIKE '%love%'：15 句；精確比對 love：14 句
+2026-12-25 11:43:27,374 [INFO] week_06_exercise_10_Quotes_select:    多算的：['live-death-love']
