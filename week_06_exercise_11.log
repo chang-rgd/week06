@@ -1,0 +1,3 @@
+2026-12-25 11:43:27,516 [INFO] week_06_exercise_11_Quotes_update: 已建立備份：quotes_sqlite_backup.db
+2026-12-25 11:43:27,518 [INFO] week_06_exercise_11_Quotes_update: Q1 UPDATE：將 3 筆空 tags 改為 NULL
+2026-12-25 11:43:27,520 [INFO] week_06_exercise_11_Quotes_update: Q2 UPDATE：將 2 筆含彎引號 ’ 的名言改為直引號 '
